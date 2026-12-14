@@ -1,0 +1,51 @@
+.header {
+  position: relative;
+  padding: 90px 20px 30px;
+  background: #004d00c7;
+}
+
+.userBar {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  left: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.userName {
+  overflow: hidden;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.logout {
+  padding: 6px 14px;
+  border: 1px solid #ffffff;
+  border-radius: 100px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.logout:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.title {
+  font-size: 25px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.hint {
+  padding-top: 5px;
+  font-size: 15px;
+  font-weight: 300;
+  color: #ffffff;
+}

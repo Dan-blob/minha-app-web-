@@ -1,0 +1,78 @@
+/* Estilos partilhados pelo Signup, Login e Create Expense. */
+
+.page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 60px 24px 24px;
+  background: #ffffff;
+}
+
+.header {
+  margin-top: 10px;
+  margin-bottom: 30px;
+}
+
+.title {
+  margin-bottom: 8px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #0c0b0b;
+}
+
+.subtitle {
+  font-size: 14px;
+  line-height: 20px;
+  color: #666;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 16px 0;
+  border-radius: 100px;
+  background: #1a741a;
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.button:hover {
+  background: #156015;
+}
+
+.error {
+  font-size: 13px;
+  color: #c0392b;
+}
+
+/* margin-top: auto empurra o texto para o fundo da página
+   (substitui os "top" negativos do React Native). */
+.footer {
+  margin-top: auto;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #888;
+  text-align: center;
+}
+
+.link {
+  font-weight: 700;
+  color: #137113;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,157 @@
+.page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  background: #f3f8f9;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 20px 20px 24px;
+}
+
+.totalCard {
+  margin-bottom: 20px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.totalLabel {
+  font-size: 14px;
+  color: #777;
+}
+
+.totalAmount {
+  margin-top: 5px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #016301;
+}
+
+.totalCount {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #888;
+}
+
+.sectionTitle {
+  margin-bottom: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #201f1f;
+}
+
+.filterRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.filterButton {
+  flex: 1;
+  padding: 10px 0;
+  border: 1px solid #016301;
+  border-radius: 20px;
+  background: #ffffff;
+  font-weight: 600;
+  color: #016301;
+}
+
+.filterButtonActive {
+  background: #016301;
+  color: #ffffff;
+}
+
+.amountFilterRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.amountInput {
+  flex: 1;
+  min-width: 0;
+  height: 45px;
+  padding: 0 12px;
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+  outline: none;
+  background: #ffffff;
+  color: #201f1f;
+}
+
+.amountInput:focus {
+  border-color: #016301;
+}
+
+.amountInput::placeholder {
+  color: #888;
+}
+
+.clearButton {
+  align-self: flex-end;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: #016301;
+}
+
+.clearButton:hover {
+  text-decoration: underline;
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.expenseRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  padding: 16px 15px;
+  border-radius: 10px;
+  background: #ffffff;
+}
+
+.expenseRow:hover .expenseTitle {
+  color: #137113;
+}
+
+.expenseInfo {
+  flex: 1;
+  min-width: 0;
+  margin-right: 10px;
+}
+
+.expenseTitle {
+  overflow: hidden;
+  font-size: 16px;
+  font-weight: 600;
+  color: #201f1f;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.expenseDate {
+  margin-top: 3px;
+  font-size: 12px;
+  color: #888;
+}
+
+.expenseAmount {
+  font-size: 16px;
+  font-weight: 700;
+  color: #137113;
+}
+
+.emptyText {
+  margin-top: 30px;
+  color: #888;
+  text-align: center;
+}
